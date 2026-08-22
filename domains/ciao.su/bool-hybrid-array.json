@@ -1,0 +1,31 @@
+{
+  "description": "Documentation for bool-hybrid-array open-source Python library",
+  "owner": {
+    "name": "BKsell",
+    "github": "BKsell",
+    "email": "1289270215@qq.com"
+  },
+  "records": [
+    {
+      "type": "CNAME",
+      "name": "@",
+      "content": "bksell.github.io",
+      "ttl": 900,
+      "proxied": false
+    },
+    {
+      "type": "CNAME",
+      "name": "www",
+      "content": "bksell.github.io",
+      "ttl": 900,
+      "proxied": false
+    },
+    {
+      "type": "CNAME",
+      "name": "bksell",
+      "content": "bksell.github.io",
+      "ttl": 900,
+      "proxied": false
+    }
+  ]
+}
