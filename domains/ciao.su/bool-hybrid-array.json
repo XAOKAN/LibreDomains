@@ -19,6 +19,13 @@
       "content": "bksell.github.io",
       "ttl": 3600,
       "proxied": false
+    },
+    {
+      "type": "CNAME",
+      "name": "bksell",
+      "content": "bksell.github.io",
+      "ttl": 3600,
+      "proxied": false
     }
   ]
 }
